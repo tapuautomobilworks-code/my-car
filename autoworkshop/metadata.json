@@ -1,0 +1,6 @@
+{
+  "name": "AutoWorkshop",
+  "description": "Comprehensive Automated Workshop & Garage Management System for managing jobs, inventory, employees, and finances.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
